@@ -1,0 +1,64 @@
+/* The page is only a frame for the canvas: the game draws everything else itself. */
+:root {
+  color-scheme: dark;
+  --edge: #1b1206;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--edge);
+  font: 500 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #c9a877;
+}
+
+#stage {
+  width: min(100vw, calc((100vh - 48px) * 2.6667));
+  max-width: 100vw;
+}
+
+#screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #7fc6e8;
+  image-rendering: auto;
+}
+
+#controls {
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+/* Screenshot mode: the canvas alone, filling the frame, so a shot is all game and no page. */
+body.shot-mode {
+  gap: 0;
+  background: #000;
+}
+
+body.shot-mode #controls {
+  display: none;
+}
+
+body.shot-mode #stage {
+  width: 100vw;
+  max-width: none;
+}
+
+body.shot-mode #screen {
+  width: 100vw;
+  height: 100vh;
+}
