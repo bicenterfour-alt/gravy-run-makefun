@@ -1,5 +1,9 @@
 # Gravy Run
 
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/bicenterfour-alt/gravy-run-makefun/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/bicenterfour-alt/gravy-run-makefun/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 A turkey escape game for make.fun's bounty
 [turkey-run-game-01](https://make.fun/bounty/turkey-run-game-01).
 
@@ -52,3 +56,7 @@ is edited — the same seed always gives the same frame, which is why they can b
 ## Licence
 
 MIT (`LICENSE`). `vendor/makefun-game.ts` is the competition kit's own file, unchanged.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
